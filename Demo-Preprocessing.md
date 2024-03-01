@@ -71,3 +71,39 @@ def run(
 
 ```
 
+Demo preprocessing with the xarray pipe function.
+
+```Python
+
+# PROCESS: Parameterize and implement how to go from input_files to output_files
+def run(
+    track_path: str = '???',
+    grid_path: str = '???',
+    grid_var: str = '???',
+    output_path: str = '???',
+    _skip_val: bool = False,
+):
+    log.info("Starting")
+    if not _skip_val:
+     input_validation(grid_path=grid_path, grid_var=grid_var, track_path=track_path)
+
+    map = (
+        xr.open_dataset(grid_path)
+        .pipe(ocnval.validate_latlon)
+        .pipe(ocnval.validate_time)
+        .pipe(partial(ocnval.validate_ssh, variable=grid_var)) # TODO validate rec ssh (add partial) 
+        [[grid_var]] 
+    )
+
+    Path(output_path).parent.mkdir(parents=True, exist_ok=True) # Make output directory
+    ocngri.grid_to_coord_based(
+        src_grid_ds=map,
+        tgt_coord_based_ds=xr.open_dataset(track_path)
+    ).to_netcdf(output_path)
+
+
+    if not _skip_val:
+      output_validation(output_path=output_path, track_path=track_path)
+
+```
+
