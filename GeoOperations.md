@@ -19,13 +19,22 @@
 
 ***
 
-**High-Level Operations**
-* Resample 
+## **High-Level Operations**
+
+
+**Window Operations**
 * Coarsen - block windows of fixed length
 * Rolling - Sliding windows of fixed length
-* Interpolation
+
+**Group Operations**
+* GroupBy
+* Resample
+
+Agnostic Operations
+* Apply uFunc 
 
 **Recipes**
+* Interpolation
 * Climatology
 * Anomalies
 * Regridding
