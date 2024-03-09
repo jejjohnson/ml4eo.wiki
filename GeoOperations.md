@@ -44,8 +44,12 @@ Agnostic Operations
 
 
 ***
+## Detailed Operations
 
-## **Resampling**
+
+***
+
+### **Resampling**
 
 > This will be useful for selecting the min/max values of a time series possibly over a given threshold.
 
@@ -56,7 +60,7 @@ Agnostic Operations
 
 ***
 
-## **Coarsen**
+### **Coarsen**
 
 > This will be useful for selecting the min/max values of a spatial field possibly over a given threshold.
 
@@ -66,7 +70,7 @@ Agnostic Operations
 
 ***
 
-## **Rolling**
+### **Rolling**
 
 > This is useful for capturing events with memory.
 
@@ -114,7 +118,7 @@ Agnostic Operations
 
 ***
 
-**Regridding**
+### **Regridding**
 
 
 * xcdat for horizontal regridding - [Notebook](https://xcdat.readthedocs.io/en/latest/examples/regridding-horizontal.html)
