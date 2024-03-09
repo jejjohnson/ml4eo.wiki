@@ -1,0 +1,112 @@
+**Core Operations**
+* Input
+* Split
+* Apply
+* Combine
+
+<details>
+
+![Core Operations in xarray](https://comptools.climatematch.io/_images/t5_split_apply_combine.png)
+
+</details>
+
+***
+
+* Functions - Unary Binary, etc
+* Grouped Computations
+* Windowed Computations
+
+
+***
+
+**High-Level Operations**
+* Resample 
+* Coarsen
+* Rolling
+* Interpolation
+
+**Recipes**
+* Climatology
+* Anomalies
+* Regridding
+* Fill-NANs
+* Calculating Exceedences
+* Discretization 
+
+
+***
+
+## **Resampling**
+
+> This will be useful for selecting the min/max values of a time series possibly over a given threshold.
+
+* [xarray - StackOverFlow](https://stackoverflow.com/questions/54431557/xarray-use-groupby-to-group-by-every-day-over-a-years-climatological-hourly-n)
+* [xarray-docs](https://docs.xarray.dev/en/stable/user-guide/time-series.html#)
+* xcdat time averages - [Notebook](https://xcdat.readthedocs.io/en/latest/examples/temporal-average.html)
+
+
+***
+
+## **Coarsen**
+
+> This will be useful for selecting the min/max values of a spatial field possibly over a given threshold.
+
+* [xarray-docs](https://docs.xarray.dev/en/stable/user-guide/computation.html#coarsen-large-arrays)
+* xcdat for geospatial weighted averaging - [Notebook](https://xcdat.readthedocs.io/en/latest/examples/spatial-average.html)
+* climatology with coarsen - [Notebook](https://climate-cms.org/posts/2021-07-29-coarsen_climatology.html)
+
+***
+
+## **Rolling**
+
+> This is useful for capturing events with memory.
+
+* Calculating heatwaves with rolling - [gist](https://gist.github.com/ScottWales/dd9358bea2547c99e46b197bc9f53d21)
+
+
+***
+
+### **Counting Exceedences**
+
+> This will be a string of operations but we essentially want a workflow to count the number of occurrences given a specific threshold.
+
+* count occurrences over threshold - [xarray-stackoverflow](https://stackoverflow.com/questions/62698837/calculating-percentile-for-each-gridpoint-in-xarray)
+* climate event detection - [Notebook](https://climate-cms.org/posts/2020-09-28-eventdetection.html)
+
+
+***
+
+### **Regions**
+
+* regions and zonal statistics - [Notebook](https://climate-cms.org/posts/2023-07-05-select-region-shapefile.html)
+
+***
+
+### **Climatology**
+
+* Calculating Seasonality with selectors and masks - [Notebook](https://climate-cms.org/posts/2023-11-04-seasonal-means.html)
+* Removing Climatology with mapping - [Notebook](https://earth-env-data-science.github.io/lectures/xarray/xarray-part2.html)
+* Calculating ENSO with xarray - [Pythia](https://foundations.projectpythia.org/core/xarray/enso-xarray.html)
+* Simple Example with Hostorical Period - [Notebook](https://tutorials.dkrz.de/use-case_ensemble-analysis_intake-xarray_cmip6.html)
+* Simple Climatology - [Notebook](https://comptools.climatematch.io/tutorials/W1D1_ClimateSystemOverview/student/W1D1_Tutorial5.html)
+* xcdat for climatologies - [Notebook](https://xcdat.readthedocs.io/en/latest/examples/climatology-and-departures.html)
+* Extended Tutorial - [CDS Docs](https://ecmwf-projects.github.io/copernicus-training-c3s/reanalysis-climatology.html)
+
+***
+
+### **Anomalies**
+
+* Calculating Anomalies with Climatology and Weighted Means - [Notebook](https://comptools.climatematch.io/tutorials/W1D1_ClimateSystemOverview/student/W1D1_Tutorial6.html)
+* xcdat for anomalies - [Notebook](https://xcdat.readthedocs.io/en/latest/examples/climatology-and-departures.html)
+* Extended Tutorial - [CDS Website](https://ecmwf-projects.github.io/copernicus-training-c3s/reanalysis-climatology.html)
+* Calculating Climatology & Anomalies with Dask - [Gist](https://gist.github.com/rabernat/30e7b747f0e3583b5b776e4093266114)
+* Rainfall Anomalies and Climatology with Dask - [Notebook](https://docs.digitalearthafrica.org/sandbox/notebooks/Real_world_examples/Rainfall_anomaly_CHIRPS.html)
+
+
+***
+
+**Regridding**
+
+
+* xcdat for horizontal regridding - [Notebook](https://xcdat.readthedocs.io/en/latest/examples/regridding-horizontal.html)
+* xcdat for vertical regridding - [Notebook](https://xcdat.readthedocs.io/en/latest/examples/regridding-vertical.html)
