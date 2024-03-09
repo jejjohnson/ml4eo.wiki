@@ -4,3 +4,4 @@
 * [GeoCube](https://corteva.github.io/geocube/latest/index.html) - compatibility between rasters and vectors
 * [regionmask](https://regionmask.readthedocs.io/en/stable/) - working with masks and shape files for xarray
 * [rioxarray](https://corteva.github.io/rioxarray/stable/) - rasterio and xarray compatibility
+* [SatPy](https://satpy.readthedocs.io/en/stable/) - read some common satellite data into xarray datasets.
