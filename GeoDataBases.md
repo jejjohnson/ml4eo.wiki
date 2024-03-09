@@ -11,6 +11,7 @@
 #### Sentinel
 
 - S1, S2 GEE - [GEE Website](https://developers.google.com/earth-engine/datasets/catalog/sentinel)
+- Major Tom 4 S1 and S2 - [HuggingFace](https://huggingface.co/Major-TOM)
 - [Copernicus Data Space](https://dataspace.copernicus.eu/explore-data)
 
 #### MODIS
@@ -47,7 +48,6 @@
 
 ## Misc 
 
-- Major Tom 4 S1 and S2 - [HuggingFace](https://huggingface.co/Major-TOM)
 - WeatherBench2
 - ERA5 + Physics Informed Metrics - [ChaosBench](https://leap-stc.github.io/ChaosBench)
 - ClimX
