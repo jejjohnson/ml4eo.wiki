@@ -120,7 +120,9 @@ Agnostic Operations
 
 ***
 
-### **Regridding**
+### **Interpolation**
+
+> Synonyms - Regrid, Resample, Reproject
 
 
 * xcdat for horizontal regridding - [Notebook](https://xcdat.readthedocs.io/en/latest/examples/regridding-horizontal.html)
