@@ -31,6 +31,7 @@ xds["name_of_variable"].rio.to_raster('path/to/file/file.tif')
 xds[“variable”].to_netcdf(“path/to/file/file.nc”)
 ```
 
+- xrpatcher
 - TorchGeo - [Quickie Tutorial](https://github.com/AMergy/intro2torchgeo/blob/main/notebooks/1_data_exploration.ipynb)
 - Raster-Vision
 
