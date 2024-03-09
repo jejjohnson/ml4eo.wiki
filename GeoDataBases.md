@@ -35,6 +35,8 @@
 ***
 ## Simulations
 
+- ClimSim
+
 
 ### Climate Projections
 
@@ -46,9 +48,18 @@
 
 - [Herbie](https://herbie.readthedocs.io/en/latest/index.html)
 
-## Misc 
+***
+## Reanalysis
 
+### ERA5
+
+- CDSAPI
 - WeatherBench2
 - ERA5 + Physics Informed Metrics - [ChaosBench](https://leap-stc.github.io/ChaosBench)
-- ClimX
-- ClimSim
+- ClimaX
+
+### Ocean
+
+- HYCOM
+- GLORYS
+- NCEP
