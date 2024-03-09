@@ -21,8 +21,8 @@
 
 **High-Level Operations**
 * Resample 
-* Coarsen
-* Rolling
+* Coarsen - block windows of fixed length
+* Rolling - Sliding windows of fixed length
 * Interpolation
 
 **Recipes**
