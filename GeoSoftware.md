@@ -5,6 +5,7 @@
 * [SatPy](https://satpy.readthedocs.io/en/stable/) - read some common satellite data into xarray datasets.
 * [GeoWombat](https://geowombat.readthedocs.io/en/latest/index.html) - General purpose raster processor
 
+
 ***
 
 **Vectors**
@@ -20,9 +21,22 @@
 
 ***
 
+**Math**
+
+* [xarray-einstats](https://einstats.python.arviz.org/en/latest/) - linear algebra, Einops and statistics
+* [xskillscore](https://github.com/xarray-contrib/xskillscore) - pixel-wise metrics using ufuncs 
+* [xrft](https://github.com/xgcm/xrft) - Fourier transforms 
+* [xeofs](https://github.com/xarray-contrib/xeofs) - empirical orthogonal functions (PCA)
+* [MetPy](https://unidata.github.io/MetPy/latest/index.html) - derivatives and geophysical calculations
+* [xinvert](https://xinvert.readthedocs.io/en/latest/) - Poisson equation inversion with numba
+* [pint-xarray](https://pint-xarray.readthedocs.io/en/stable/index.html) - units aware xarray
+
+***
+
 **Interpolation**
 
 * [xarray-regrid](https://github.com/EXCITED-CO2/xarray-regrid) - regrid rectilinear grids
+* [pyinterp](https://pangeo-pyinterp.readthedocs.io/en/latest/) - interpolation for unstructured grids and nans
 * [xesmf](https://pangeo-xesmf.readthedocs.io/en/latest/) - regrid curvilinear grids
 
 ***
@@ -47,6 +61,5 @@
 
 **Visualization**
 
-* [DataShader](https://datashader.org/)
-* 
+* [Holoviz](https://holoviz.org/)
 * [Terracotta ](https://github.com/DHI/terracotta) - easily create a nice database for visualizing geotiffs.
