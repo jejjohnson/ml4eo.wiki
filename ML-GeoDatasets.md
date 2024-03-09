@@ -60,6 +60,8 @@ image: Array = xds[“variable”].values.astype(np.uint8)
 imsave(save_path, image)
 ```
 
+- JAX - Minimal Dataset and Dataloader in [Repo](https://github.com/HMUNACHI/nanodl/blob/main/nanodl/__src/utils/data.py)
+- Dataset and DataLoader for Coordinate-Based Data - [Merlin DataLoader](https://github.com/NVIDIA-Merlin/dataloader)
 - Framework Agnostic - [mlx-data](https://github.com/ml-explore/mlx-data)
 - PyTorch - [Torch.utils.data](https://pytorch.org/docs/stable/data.html)
 - TensorFlow - [TensorFlow-Datasets](https://www.tensorflow.org/datasets)
