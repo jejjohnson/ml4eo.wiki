@@ -42,6 +42,7 @@
 
 #### **CMIP**
 
+* xarray + GCFS (Free) - [xarray tutorial docs](https://tutorial.xarray.dev/intermediate/cmip6-cloud.html)
 * xmip examples - [Notebook](https://earth-env-data-science.github.io/lectures/models/cmip.html)
 
 #### Numerical Weather Predictions (NWP)
