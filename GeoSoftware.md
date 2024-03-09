@@ -5,3 +5,4 @@
 * [regionmask](https://regionmask.readthedocs.io/en/stable/) - working with masks and shape files for xarray
 * [rioxarray](https://corteva.github.io/rioxarray/stable/) - rasterio and xarray compatibility
 * [SatPy](https://satpy.readthedocs.io/en/stable/) - read some common satellite data into xarray datasets.
+* [GeoWombat](https://geowombat.readthedocs.io/en/latest/index.html) - General purpose raster processor
