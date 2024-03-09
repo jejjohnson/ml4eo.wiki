@@ -1,12 +1,17 @@
 
 **Concepts**
 
-* Datasets (GeoData and Non-Geo)
+* NonGeoDatasets
+* GeoDatasets
 * Transforms
 * DataLoaders
 * DataModules
 
+***
 ## Datasets
+
+- Numpy Arrays
+- GeoTiffs
 
 ### GeoDatasets
 
