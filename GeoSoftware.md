@@ -38,6 +38,9 @@
 * [xarray-regrid](https://github.com/EXCITED-CO2/xarray-regrid) - regrid rectilinear grids
 * [pyinterp](https://pangeo-pyinterp.readthedocs.io/en/latest/) - interpolation for unstructured grids and nans
 * [xesmf](https://pangeo-xesmf.readthedocs.io/en/latest/) - regrid curvilinear grids
+* [pyresample](https://pyresample.readthedocs.io/en/latest/)
+* [geotiepoints](https://python-geotiepoints.readthedocs.io/en/latest/)
+
 
 ***
 
