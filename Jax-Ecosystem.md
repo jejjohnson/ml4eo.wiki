@@ -9,22 +9,22 @@
 **Software**
 
 
-* Cola, einx, Einops, matfree, kernex, [torchquad](https://github.com/esa/torchquad), [interpax](https://github.com/f0uriest/interpax)
+* Cola, [einx](https://github.com/fferflo/einx), [einops](https://github.com/arogozhnikov/einops), matfree, kernex, [torchquad](https://github.com/esa/torchquad), [interpax](https://github.com/f0uriest/interpax), [jpu](https://github.com/dfm/jpu), [pcax](https://github.com/alonfnt/pcax), [dm-pix](https://github.com/google-deepmind/dm_pix)
 * [quax](https://github.com/patrick-kidger/quax), jaxtyping
 * [coordinax ](https://github.com/GalacticDynamics/coordinax), [jaxdf](https://github.com/ucl-bug/jaxdf), [tree-math](https://github.com/google/tree-math)
 * Equinox, Flax, [Keras](https://github.com/keras-team/keras)
 * [xarray_jax](https://github.com/google-deepmind/graphcast)
 * Diffrax, 
-* Optimistix, LineaX, Optax, JaxOpt
+* Optimistix, LineaX, Optax, JaxOpt, [ott](https://github.com/ott-jax/ott)
 * sympy2jax
 * blackjack, numpyro, [numpyro-ext](https://github.com/dfm/numpyro-ext), tfp.substrate.jax, [fenbux](https://github.com/JiaYaobo/fenbux),
-[bayeux](https://github.com/jax-ml/bayeux)
+[bayeux](https://github.com/jax-ml/bayeux), [jaxns](https://github.com/Joshuaalbert/jaxns), [efax](https://github.com/NeilGirdhar/efax)
 * [FlowMC](https://github.com/kazewong/flowMC), [flowjax](https://github.com/danielward27/flowjax)
 * [GPJax](https://github.com/JaxGaussianProcesses/GPJax), [TinyGP](https://tinygp.readthedocs.io/en/latest/index.html)
-* [Dynamax](https://github.com/probml/dynamax), [ReBayes](https://github.com/probml/rebayes), [sts-jax](https://github.com/probml/sts-jax)
-* FiniteDiffX, FiniteVolX, SpectralDiffX, [jax-fem](https://github.com/deepmodeling/jax-fem), [Probfindiff](https://github.com/pnkraemer/probfindiff)
+* [Dynamax](https://github.com/probml/dynamax), [ReBayes](https://github.com/probml/rebayes), [sts-jax](https://github.com/probml/sts-jax), [dynax](https://github.com/fhchl/dynax)
+* FiniteDiffX, FiniteVolX, SpectralDiffX, [jax-fem](https://github.com/deepmodeling/jax-fem), [Probfindiff](https://github.com/pnkraemer/probfindiff), [LapJax](https://github.com/YWolfeee/lapjax), [RBF-FDax](https://github.com/kvndhrty/RBF-FDax)
 * [DiffEqZoo](https://github.com/pnkraemer/diffeqzoo), [pyqg-jax](https://github.com/karlotness/pyqg-jax), [pyshocks](https://github.com/alexfikl/pyshocks), somaX, [dinosaur](https://github.com/google-research/dinosaur), [veros](https://github.com/team-ocean/veros)
-* [orthojax](https://github.com/PredictiveScienceLab/orthojax), [jax-wavelet-toolbox](https://github.com/v0lta/Jax-Wavelet-Toolbox), [cr-wavelets](https://github.com/carnotresearch/cr-wavelets), [s2fft](https://github.com/astro-informatics/s2fft), [s2ball](https://github.com/astro-informatics/s2ball), [s2wav](https://github.com/astro-informatics/s2wav)
-* [mpi4jax](https://github.com/mpi4jax/mpi4jax), [paxml](https://github.com/google/paxml)
+* [orthojax](https://github.com/PredictiveScienceLab/orthojax), [jax-wavelet-toolbox](https://github.com/v0lta/Jax-Wavelet-Toolbox), [cr-wavelets](https://github.com/carnotresearch/cr-wavelets), [s2fft](https://github.com/astro-informatics/s2fft), [s2ball](https://github.com/astro-informatics/s2ball), [s2wav](https://github.com/astro-informatics/s2wav), [orthax](https://github.com/f0uriest/orthax)
+* [mpi4jax](https://github.com/mpi4jax/mpi4jax), [paxml](https://github.com/google/paxml), [Jax-Parallel](https://astralord.github.io/posts/exploring-parallel-strategies-with-jax/)
 
 **
