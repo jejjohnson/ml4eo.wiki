@@ -123,6 +123,8 @@ Agnostic Operations
 ### **Interpolation**
 
 > Synonyms - Regrid, Resample, Reproject
+> **Resampling** - Moving data to a higher or lower resolution.
+> **Regridding** - Moving data from one grid resolution/composition to different one
 
 
 * xcdat for horizontal regridding - [Notebook](https://xcdat.readthedocs.io/en/latest/examples/regridding-horizontal.html)
