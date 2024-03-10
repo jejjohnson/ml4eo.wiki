@@ -1,7 +1,14 @@
 **File Management**
 
-* Pathlib
+* [pathlib](https://docs.python.org/3/library/pathlib.html)
+* [fsspec](https://github.com/fsspec)
+* [upath](https://github.com/fsspec/universal_pathlib)
 * **[CloudPathLib](https://github.com/drivendataorg/cloudpathlib)** - nice package for dealing with cloud data.
+* [toolz](https://toolz.readthedocs.io/en/latest/api.html)
+
+**Data Management**
+
+* [dvc](https://dvc.org/)
 
 **Satellites**
 
