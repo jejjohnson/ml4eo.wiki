@@ -6,10 +6,25 @@
 * [Differentiable Programming](https://predictivesciencelab.github.io/advanced-scientific-machine-learning/differentiation/00_intro.html)
 
 ***
-**Software**
+## **Software**
 
+### Math
 
-* Cola, Lab, [autoray](https://autoray.readthedocs.io/en/latest/), [einx](https://github.com/fferflo/einx), [einops](https://github.com/arogozhnikov/einops), matfree, kernex, [torchquad](https://github.com/esa/torchquad), [interpax](https://github.com/f0uriest/interpax), [jpu](https://github.com/dfm/jpu), [pcax](https://github.com/alonfnt/pcax), [dm-pix](https://github.com/google-deepmind/dm_pix)
+**Linear Algebra**
+* Cola, [Lab](https://github.com/wesselb/lab), [autoray](https://autoray.readthedocs.io/en/latest/), [einx](https://github.com/fferflo/einx), [einops](https://github.com/arogozhnikov/einops), matfree,
+
+**Convolutions**
+
+* kernex
+* serket
+
+**Integration**
+
+[torchquad](https://github.com/esa/torchquad),
+
+**Interpolation**
+
+ [interpax](https://github.com/f0uriest/interpax), [jpu](https://github.com/dfm/jpu), [pcax](https://github.com/alonfnt/pcax), [dm-pix](https://github.com/google-deepmind/dm_pix)
 * [Nyx](https://github.com/stanbiryukov/Nyx), [RBF](https://github.com/treverhines/RBF), [KernelBiome](https://github.com/shimenghuang/KernelBiome/blob/fed4e05c0a1b83deb437a9759b6d941fe08abe01/kernelbiome/kernels_jax.py)
 * [quax](https://github.com/patrick-kidger/quax), jaxtyping
 * [coordinax ](https://github.com/GalacticDynamics/coordinax), [jaxdf](https://github.com/ucl-bug/jaxdf), [tree-math](https://github.com/google/tree-math)
