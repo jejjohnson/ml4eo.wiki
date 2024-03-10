@@ -124,9 +124,19 @@ Agnostic Operations
 
 > Synonyms - Regrid, Resample, Reproject
 
+In general, we often need to interpolate data because of various reasons. For example, we may have some messy *unstructured* data structure which are basically point clouds with arbitrary and we want to move them to a *structured* data structure.
+
 **Resampling** - Moving data to a higher or lower resolution
 
 **Regridding** - Moving data from one grid resolution/composition to different one
+
+
+**Guides**
+
+* [Introduction to Interpolation](https://www.neonscience.org/resources/learning-hub/tutorials/spatial-interpolation-basics)
+* [NCAR Regridding Guide](https://climatedataguide.ucar.edu/climate-tools/regridding-overview)
+
+**Packages**
 
 
 * xcdat for horizontal regridding - [Notebook](https://xcdat.readthedocs.io/en/latest/examples/regridding-horizontal.html)
