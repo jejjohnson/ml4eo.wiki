@@ -92,4 +92,4 @@
 
 * Streamlit
 * FastAPI
-* Daytona + DevContainer
+* [Daytona](https://github.com/daytonaio/daytona) + DevContainer
