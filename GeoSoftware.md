@@ -93,3 +93,15 @@
 * Streamlit
 * FastAPI
 * [Daytona](https://github.com/daytonaio/daytona) + DevContainer
+
+
+***
+
+* Hydra, Hydra-Zen
+* Typer
+* Ruff
+* Pyright
+* MyPy
+* I sort
+* pre-commit-config
+* GitHub Actions
