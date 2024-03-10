@@ -125,6 +125,7 @@ Agnostic Operations
 > Synonyms - Regrid, Resample, Reproject
 
 **Resampling** - Moving data to a higher or lower resolution
+
 **Regridding** - Moving data from one grid resolution/composition to different one
 
 
