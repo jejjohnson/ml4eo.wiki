@@ -62,6 +62,7 @@ imsave(save_path, image)
 ```
 
 - JAX - Minimal Dataset and Dataloader in [Repo](https://github.com/HMUNACHI/nanodl/blob/main/nanodl/__src/utils/data.py)
+- [jaxonloader](https://github.com/Artur-Galstyan/jaxonloader) | [hydrax](https://github.com/redhottensors/hydrax) | [jax-dataloader](https://github.com/BirkhoffG/jax-dataloader)
 - Dataset and DataLoader for Coordinate-Based Data - [Merlin DataLoader](https://github.com/NVIDIA-Merlin/dataloader)
 - Framework Agnostic - [mlx-data](https://github.com/ml-explore/mlx-data)
 - PyTorch - [Torch.utils.data](https://pytorch.org/docs/stable/data.html)
