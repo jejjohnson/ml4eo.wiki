@@ -10,6 +10,7 @@
 
 
 * Cola, [einx](https://github.com/fferflo/einx), [einops](https://github.com/arogozhnikov/einops), matfree, kernex, [torchquad](https://github.com/esa/torchquad), [interpax](https://github.com/f0uriest/interpax), [jpu](https://github.com/dfm/jpu), [pcax](https://github.com/alonfnt/pcax), [dm-pix](https://github.com/google-deepmind/dm_pix)
+* [Nyx](https://github.com/stanbiryukov/Nyx), [RBF](https://github.com/treverhines/RBF)
 * [quax](https://github.com/patrick-kidger/quax), jaxtyping
 * [coordinax ](https://github.com/GalacticDynamics/coordinax), [jaxdf](https://github.com/ucl-bug/jaxdf), [tree-math](https://github.com/google/tree-math)
 * Equinox, Flax, [Keras](https://github.com/keras-team/keras)
