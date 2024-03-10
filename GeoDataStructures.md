@@ -3,6 +3,8 @@ A small list of resources when thinking about data structures for EO data
 **General Tutorials**
 
 * [Data Carpentry ](https://datacarpentry.org/organization-geospatial/instructor/index.html)- [Rasters](https://datacarpentry.org/organization-geospatial/instructor/01-intro-raster-data.html) | [Vectors](https://datacarpentry.org/organization-geospatial/instructor/02-intro-vector-data.html) | [Coordinate Reference Systems](https://datacarpentry.org/organization-geospatial/instructor/03-crs.html)
+* (General Introduction)[https://openeo.org/documentation/1.0/datacubes.html#datacubes]
+* [Xarray DataStructures Tutorial](https://tutorial.xarray.dev/fundamentals/01_data_structures.html)
 
 ***
 
