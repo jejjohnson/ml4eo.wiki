@@ -24,3 +24,4 @@
 * FiniteDiffX, FiniteVolX, SpectralDiffX, [jax-fem](https://github.com/deepmodeling/jax-fem), [Probfindiff](https://github.com/pnkraemer/probfindiff)
 * [DiffEqZoo](https://github.com/pnkraemer/diffeqzoo), [pyshocks](https://github.com/alexfikl/pyshocks), somaX, [dinosaur](https://github.com/google-research/dinosaur), [veros](https://github.com/team-ocean/veros)
 * [orthojax](https://github.com/PredictiveScienceLab/orthojax), [jax-wavelet-toolbox](https://github.com/v0lta/Jax-Wavelet-Toolbox), [cr-wavelets](https://github.com/carnotresearch/cr-wavelets), [s2fft](https://github.com/astro-informatics/s2fft), [s2ball](https://github.com/astro-informatics/s2ball), [s2wav](https://github.com/astro-informatics/s2wav)
+* [mpi4jax](https://github.com/mpi4jax/mpi4jax)
