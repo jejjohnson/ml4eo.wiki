@@ -142,3 +142,5 @@ In general, we often need to interpolate data because of various reasons. For ex
 * xcdat for horizontal regridding - [Notebook](https://xcdat.readthedocs.io/en/latest/examples/regridding-horizontal.html)
 * xcdat for vertical regridding - [Notebook](https://xcdat.readthedocs.io/en/latest/examples/regridding-vertical.html)
 * Comparison of Interpolation Methods - xarray, pyinterp, xegrid, scipy - [Notebook](https://github.com/GeospatialGeeks/Py4Geo/blob/master/Regridding%20and%20Spatial%20Interpolation%20in%20Python.ipynb)
+* Simple example with rioxarray & `xarray` - [blog](https://www.theurbanist.com.au/2022/02/updated-how-to-create-an-xarray-dataset-from-scratch-reproject-and-save/)
+* Example with GOES and rioxarray - [stackoverflow](https://gis.stackexchange.com/questions/349886/using-rioxarray-qgis-projection)
