@@ -85,3 +85,11 @@
 
 * [Holoviz](https://holoviz.org/)
 * [Terracotta ](https://github.com/DHI/terracotta) - easily create a nice database for visualizing geotiffs.
+
+***
+
+**Deployment**
+
+* Streamlit
+* FastAPI
+* Docker
