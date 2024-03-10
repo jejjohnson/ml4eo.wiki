@@ -11,11 +11,11 @@
 
 * Cola, einx, Einops, matfree, kernex, [torchquad](https://github.com/esa/torchquad), [interpax](https://github.com/f0uriest/interpax)
 * [quax](https://github.com/patrick-kidger/quax), jaxtyping
-* Equinox, Flax
+* Equinox, Flax, [xarray_jax](https://github.com/google-deepmind/graphcast)
 * Diffrax, 
 * Optimistix, LineaX, Optax, JaxOpt
 * sympy2jax
-* blackjack, numpyro, tfp.substrate.jax
+* blackjack, numpyro, tfp.substrate.jax, [fenbux](https://github.com/JiaYaobo/fenbux)
 * [FlowMC](https://github.com/kazewong/flowMC), [flowjax](https://github.com/danielward27/flowjax)
 * [GPJax](https://github.com/JaxGaussianProcesses/GPJax), [TinyGP](https://tinygp.readthedocs.io/en/latest/index.html)
 * [Dynamax](https://github.com/probml/dynamax), [ReBayes](https://github.com/probml/rebayes), [sts-jax](https://github.com/probml/sts-jax)
