@@ -85,6 +85,9 @@
 
 * [Holoviz](https://holoviz.org/)
 * [Terracotta ](https://github.com/DHI/terracotta) - easily create a nice database for visualizing geotiffs.
+* Matplotlib
+* Seaborn
+* Cartopy
 
 ***
 
@@ -102,6 +105,7 @@
 * Ruff
 * Pyright
 * MyPy
-* I sort
+* Isort
 * pre-commit-config
 * GitHub Actions
+* Scalene
