@@ -11,21 +11,30 @@
 ### Math
 
 **Linear Algebra**
-* Cola, [Lab](https://github.com/wesselb/lab), [autoray](https://autoray.readthedocs.io/en/latest/), [einx](https://github.com/fferflo/einx), [einops](https://github.com/arogozhnikov/einops), matfree,
+* Cola, [Lab](https://github.com/wesselb/lab)
+* [autoray](https://autoray.readthedocs.io/en/latest/)
+* [einx](https://github.com/fferflo/einx)
+* [einops](https://github.com/arogozhnikov/einops)
+* matfree
+* [**opt-einsum**](https://github.com/dgasmith/opt_einsum) - optimized einsum (numpy, JAX, TF, PyTorch, Dask, CuPy, Sparse)
 
+***
 **Symbolic Math**
 
 * sympy2jax
 
+***
 **Convolutions**
 
 * kernex
 * serket
 
+***
 **Integration**
 
 [torchquad](https://github.com/esa/torchquad),
 
+***
 **Interpolation**
 
  [interpax](https://github.com/f0uriest/interpax), [jpu](https://github.com/dfm/jpu), [pcax](https://github.com/alonfnt/pcax), [dm-pix](https://github.com/google-deepmind/dm_pix)
@@ -36,10 +45,16 @@
 * [xarray_jax](https://github.com/google-deepmind/graphcast)
 * Diffrax, 
 
+***
 **Optimization**
 
 * Optimistix, LineaX, Optax, JaxOpt, [ott](https://github.com/ott-jax/ott)
 * [varz](https://github.com/wesselb/varz) - Simple, multi-backend constrained (L-BFGS) and unconstrained optimization (Adam).
+
+***
+**Kernels**
+
+* [**mlkernels**](https://github.com/wesselb/mlkernels) - Kernel Matrices (JAX, TF, PyTorch, Julia).
 
 ### Probabilistic 
 
