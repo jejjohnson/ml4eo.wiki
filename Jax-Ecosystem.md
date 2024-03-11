@@ -31,7 +31,13 @@
 * Equinox, Flax, [Keras](https://github.com/keras-team/keras)
 * [xarray_jax](https://github.com/google-deepmind/graphcast)
 * Diffrax, 
+
+**Optimization**
+
 * Optimistix, LineaX, Optax, JaxOpt, [ott](https://github.com/ott-jax/ott)
+* [varz](https://github.com/wesselb/varz) - Simple, multi-backend constrained (L-BFGS) and unconstrained optimization (Adam).
+
+
 * sympy2jax
 * blackjack, numpyro, [numpyro-ext](https://github.com/dfm/numpyro-ext), tfp.substrate.jax, [fenbux](https://github.com/JiaYaobo/fenbux),
 [bayeux](https://github.com/jax-ml/bayeux), [jaxns](https://github.com/Joshuaalbert/jaxns), [efax](https://github.com/NeilGirdhar/efax)
