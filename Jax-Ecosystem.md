@@ -89,9 +89,14 @@
 * Diffrax, 
 * [**probdiffeq**](https://github.com/pnkraemer/probdiffeq) - probabilistic solvers for differential equations
 
-### PDE Packages
+### ODE Implementations
 
 * [DiffEqZoo](https://github.com/pnkraemer/diffeqzoo)
+* [Dysts](https://github.com/williamgilpin/dysts)
+* [sdeint](https://github.com/mattja/sdeint)
+
+### PDE Implementations
+
 *  [pyqg-jax](https://github.com/karlotness/pyqg-jax)
 [pyshocks](https://github.com/alexfikl/pyshocks)
 * somaX,
