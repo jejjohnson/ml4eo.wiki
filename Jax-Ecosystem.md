@@ -15,7 +15,7 @@
 * [autoray](https://autoray.readthedocs.io/en/latest/)
 * [einx](https://github.com/fferflo/einx)
 * [einops](https://github.com/arogozhnikov/einops)
-* matfree
+* [**matfree**](https://github.com/pnkraemer/matfree) - Matrix-Free linear algebra in JAX
 * [**opt-einsum**](https://github.com/dgasmith/opt_einsum) - optimized einsum (numpy, JAX, TF, PyTorch, Dask, CuPy, Sparse)
 
 ***
@@ -40,7 +40,12 @@
  [interpax](https://github.com/f0uriest/interpax), [jpu](https://github.com/dfm/jpu), [pcax](https://github.com/alonfnt/pcax), [dm-pix](https://github.com/google-deepmind/dm_pix)
 * [Nyx](https://github.com/stanbiryukov/Nyx), [RBF](https://github.com/treverhines/RBF), [KernelBiome](https://github.com/shimenghuang/KernelBiome/blob/fed4e05c0a1b83deb437a9759b6d941fe08abe01/kernelbiome/kernels_jax.py)
 * [quax](https://github.com/patrick-kidger/quax), jaxtyping
-* [coordinax ](https://github.com/GalacticDynamics/coordinax), [jaxdf](https://github.com/ucl-bug/jaxdf), [tree-math](https://github.com/google/tree-math)
+
+### Special DataStructures
+
+* [coordinax ](https://github.com/GalacticDynamics/coordinax)
+* [jaxdf](https://github.com/ucl-bug/jaxdf)
+* [tree-math](https://github.com/google/tree-math)
 
 ## Neural Networks
 
@@ -63,12 +68,28 @@
 
 ### Probabilistic 
 
-* blackjack, numpyro, [numpyro-ext](https://github.com/dfm/numpyro-ext), tfp.substrate.jax, [fenbux](https://github.com/JiaYaobo/fenbux),
-[bayeux](https://github.com/jax-ml/bayeux), [jaxns](https://github.com/Joshuaalbert/jaxns), [efax](https://github.com/NeilGirdhar/efax)
-* [FlowMC](https://github.com/kazewong/flowMC), [flowjax](https://github.com/danielward27/flowjax)
-* [GPJax](https://github.com/JaxGaussianProcesses/GPJax), [TinyGP](https://tinygp.readthedocs.io/en/latest/index.html)
+* blackjack, 
+* numpyro
+* [numpyro-ext](https://github.com/dfm/numpyro-ext)
+* tfp.substrate.jax
+* [fenbux](https://github.com/JiaYaobo/fenbux),
+* [bayeux](https://github.com/jax-ml/bayeux)
+* [jaxns](https://github.com/Joshuaalbert/jaxns)
+* [efax](https://github.com/NeilGirdhar/efax)
+* [SGMCMCJax](https://github.com/jeremiecoullon/SGMCMCJax) - stochastic Gradient samplers in jax
+
+#### Normalizing Flows
+
+* [FlowMC](https://github.com/kazewong/flowMC)
+* [flowjax](https://github.com/danielward27/flowjax)
+
+#### Gaussian Processes
+
+* [GPJax](https://github.com/JaxGaussianProcesses/GPJax)
+* [TinyGP](https://tinygp.readthedocs.io/en/latest/index.html)
 
 ### State Space Models
+
 * [Dynamax](https://github.com/probml/dynamax)
 * [ReBayes](https://github.com/probml/rebayes)
 * [sts-jax](https://github.com/probml/sts-jax)
