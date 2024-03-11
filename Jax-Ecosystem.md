@@ -41,9 +41,12 @@
 * [Nyx](https://github.com/stanbiryukov/Nyx), [RBF](https://github.com/treverhines/RBF), [KernelBiome](https://github.com/shimenghuang/KernelBiome/blob/fed4e05c0a1b83deb437a9759b6d941fe08abe01/kernelbiome/kernels_jax.py)
 * [quax](https://github.com/patrick-kidger/quax), jaxtyping
 * [coordinax ](https://github.com/GalacticDynamics/coordinax), [jaxdf](https://github.com/ucl-bug/jaxdf), [tree-math](https://github.com/google/tree-math)
+
+## Neural Networks
+
 * Equinox, Flax, [Keras](https://github.com/keras-team/keras)
 * [xarray_jax](https://github.com/google-deepmind/graphcast)
-* Diffrax, 
+
 
 ***
 **Optimization**
@@ -56,17 +59,46 @@
 
 * [**mlkernels**](https://github.com/wesselb/mlkernels) - Kernel Matrices (JAX, TF, PyTorch, Julia).
 
+
+
 ### Probabilistic 
 
 * blackjack, numpyro, [numpyro-ext](https://github.com/dfm/numpyro-ext), tfp.substrate.jax, [fenbux](https://github.com/JiaYaobo/fenbux),
 [bayeux](https://github.com/jax-ml/bayeux), [jaxns](https://github.com/Joshuaalbert/jaxns), [efax](https://github.com/NeilGirdhar/efax)
 * [FlowMC](https://github.com/kazewong/flowMC), [flowjax](https://github.com/danielward27/flowjax)
 * [GPJax](https://github.com/JaxGaussianProcesses/GPJax), [TinyGP](https://tinygp.readthedocs.io/en/latest/index.html)
-* [Dynamax](https://github.com/probml/dynamax), [ReBayes](https://github.com/probml/rebayes), [sts-jax](https://github.com/probml/sts-jax), [dynax](https://github.com/fhchl/dynax)
-* FiniteDiffX, FiniteVolX, SpectralDiffX, [jax-fem](https://github.com/deepmodeling/jax-fem), [Probfindiff](https://github.com/pnkraemer/probfindiff), [LapJax](https://github.com/YWolfeee/lapjax), [RBF-FDax](https://github.com/kvndhrty/RBF-FDax)
-* [DiffEqZoo](https://github.com/pnkraemer/diffeqzoo), [pyqg-jax](https://github.com/karlotness/pyqg-jax), [pyshocks](https://github.com/alexfikl/pyshocks), somaX, [dinosaur](https://github.com/google-research/dinosaur), [veros](https://github.com/team-ocean/veros)
 
-**Basis Functions**
+### State Space Models
+* [Dynamax](https://github.com/probml/dynamax)
+* [ReBayes](https://github.com/probml/rebayes)
+* [sts-jax](https://github.com/probml/sts-jax)
+* [dynax](https://github.com/fhchl/dynax)
+
+## Numerical Methods
+
+### Differentiation
+
+* FiniteDiffX, FiniteVolX, SpectralDiffX
+* [jax-fem](https://github.com/deepmodeling/jax-fem)
+* [Probfindiff](https://github.com/pnkraemer/probfindiff)
+* [LapJax](https://github.com/YWolfeee/lapjax)
+* [RBF-FDax](https://github.com/kvndhrty/RBF-FDax)
+
+### ODESolvers
+
+* Diffrax, 
+* [**probdiffeq**](https://github.com/pnkraemer/probdiffeq) - probabilistic solvers for differential equations
+
+### PDE Packages
+
+* [DiffEqZoo](https://github.com/pnkraemer/diffeqzoo)
+*  [pyqg-jax](https://github.com/karlotness/pyqg-jax)
+[pyshocks](https://github.com/alexfikl/pyshocks)
+* somaX,
+* [dinosaur](https://github.com/google-research/dinosaur)
+* [veros](https://github.com/team-ocean/veros)
+
+## **Basis Functions**
 
 * [orthojax](https://github.com/PredictiveScienceLab/orthojax)
 * [jax-wavelet-toolbox](https://github.com/v0lta/Jax-Wavelet-Toolbox)
