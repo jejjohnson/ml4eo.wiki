@@ -13,6 +13,10 @@
 **Linear Algebra**
 * Cola, [Lab](https://github.com/wesselb/lab), [autoray](https://autoray.readthedocs.io/en/latest/), [einx](https://github.com/fferflo/einx), [einops](https://github.com/arogozhnikov/einops), matfree,
 
+**Symbolic Math**
+
+* sympy2jax
+
 **Convolutions**
 
 * kernex
@@ -37,8 +41,8 @@
 * Optimistix, LineaX, Optax, JaxOpt, [ott](https://github.com/ott-jax/ott)
 * [varz](https://github.com/wesselb/varz) - Simple, multi-backend constrained (L-BFGS) and unconstrained optimization (Adam).
 
+### Probabilistic 
 
-* sympy2jax
 * blackjack, numpyro, [numpyro-ext](https://github.com/dfm/numpyro-ext), tfp.substrate.jax, [fenbux](https://github.com/JiaYaobo/fenbux),
 [bayeux](https://github.com/jax-ml/bayeux), [jaxns](https://github.com/Joshuaalbert/jaxns), [efax](https://github.com/NeilGirdhar/efax)
 * [FlowMC](https://github.com/kazewong/flowMC), [flowjax](https://github.com/danielward27/flowjax)
