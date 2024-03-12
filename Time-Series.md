@@ -41,7 +41,7 @@ time = xr.cftime_range("1990-01", "1992-01", freq="ME")
 [Source - Blog](https://harrisonpim.com/blog/the-best-way-to-encode-dates-times-and-other-cyclical-features)
 
 
-```
+```Python
 df['year'] = df['datetime'].dt.year
 df['month'] = df['datetime'].dt.month
 df['day'] = df['datetime'].dt.day
