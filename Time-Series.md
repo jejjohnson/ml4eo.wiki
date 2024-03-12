@@ -29,6 +29,13 @@
 
 ## PseudoCode
 
+#### Validate Time Series
+
+- [Decode Time - StackOverFlow](https://stackoverflow.com/questions/64522404/xarray-change-unit-in-time-variable)
+- [Ocean-Tools Example](https://github.com/jejjohnson/ocn-tools/blob/main/ocn_tools/_src/geoprocessing/validation.py#L47)
+- [nctoolkit hack](https://stackoverflow.com/questions/64624689/xarray-error-when-decoding-netcdf-data-with-time-units-of-years-since)
+- [xcdat.decode_time](https://xcdat.readthedocs.io/en/latest/generated/xcdat.decode_time.html)
+
 #### Create DateTime Series
 
 ```Python
