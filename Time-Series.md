@@ -25,3 +25,9 @@
 * Fourier Decomposition - [stribor](https://github.com/mbilos/stribor/blob/master/stribor/net/time_net.py#L45)
 * Sinusoidal Positional Embeddings
 * [Kernels](https://github.com/ant-research/nonstationary-time-aware-kernelized-attention)
+
+## PseudoCode
+
+```Python
+time = xr.cftime_range("1990-01", "1992-01", freq="ME")
+```
