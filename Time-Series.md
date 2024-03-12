@@ -14,6 +14,7 @@
 
 * [sktime](https://www.sktime.net/en/stable/index.html)
 * [skforecast](https://joaquinamatrodrigo.github.io/skforecast/0.9.1/index.html)
+* [feature-engine](https://feature-engine.trainindata.com/en/latest/user_guide/creation/CyclicalFeatures.html)
 
 ## Time Series Features
 
@@ -28,7 +29,26 @@
 
 ## PseudoCode
 
+#### Create DateTime Series
+
 ```Python
 dates = pd.date_range(start="2000/01/01", freq="D", periods=10)
 time = xr.cftime_range("1990-01", "1992-01", freq="ME")
+```
+
+#### Create Temporal Features
+
+```Python
+
+data['hour_sin'] = np.sin(2 * np.pi * data['hour']/24.0)
+data['hour_cos'] = np.cos(2 * np.pi * data['hour']/24.0)
+
+def encode(data, col, max_val) :
+    data [col + '_sin'] = np.sin(2 * np.pi * data[col]/max_val)
+    data [col + '_cos'] = np.cos(2 * np.pi * data[col]/max_val)
+    return data
+
+data = encode(data, 'month', 12)
+data = encode(data, 'day of week', 7)
+
 ```
