@@ -38,6 +38,27 @@ time = xr.cftime_range("1990-01", "1992-01", freq="ME")
 
 #### Create Temporal Features
 
+[Source - Blog](https://harrisonpim.com/blog/the-best-way-to-encode-dates-times-and-other-cyclical-features)
+
+
+```
+df['year'] = df['datetime'].dt.year
+df['month'] = df['datetime'].dt.month
+df['day'] = df['datetime'].dt.day
+df['day_of_week'] = df['datetime'].dt.day_of_week
+df['day_of_year'] = df['datetime'].dt.day_of_year
+df['minute_of_day'] = df['datetime'].dt.hour * 60 + df['datetime'].dt.minute
+df['quarter'] = df['datetime'].dt.quarter
+df['is_month_end'] = df['datetime'].dt.is_month_end
+df['is_leap_year'] = df['datetime'].dt.is_leap_year
+date_features = df[[
+    'year', 'month', 'day', 'day_of_week', 'day_of_year', 'minute_of_day', 
+    'quarter', 'is_month_end', 'is_leap_year'
+]].values
+```
+
+#### Create Cyclic Temporal Features
+
 ```Python
 
 data['hour_sin'] = np.sin(2 * np.pi * data['hour']/24.0)
