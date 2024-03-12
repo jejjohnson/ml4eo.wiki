@@ -27,7 +27,7 @@
 * Anomalies - Filtering + Climatology
 * Coordinate Encoders - Time, Space, Wavelength
 * Interpolate - Unstructured, Curvilinear, Rectilinear, Regular, Target (Regrid)
-* Interpolate NANs
+* Interpolate NANs - [Astrophysics - Conv + NANs](https://docs.astropy.org/en/stable/convolution/), [pyinterp - LOESS, Gauss-Seidel](https://pangeo-pyinterp.readthedocs.io/en/latest/auto_examples/ex_fill_undef.html), [SciPy - Unstructured, Rectilinear](https://docs.scipy.org/doc/scipy/reference/interpolate.html#multivariate-interpolation)
 * Filtering - Channel, Space, Time
 
 **Machine Learning Pre-Processing**
