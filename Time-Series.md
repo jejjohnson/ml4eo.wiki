@@ -17,8 +17,8 @@
 
 ## Time Series Features
 
-* Date-Decomposition -> Year, Season, Month, DOY
-* Rescale -> [0,1], [-1,1]
+* Date-Decomposition -> Year, DOY, Season, Month, Day, Hour
+* Min-Max Rescale -> [0,1], [-1,1]
 * Cyclic Features (Sin, Cosine) - [skforecast](https://joaquinamatrodrigo.github.io/skforecast/0.9.1/faq/cyclical-features-time-series.html)
 * B-Splines - [skforecast](https://joaquinamatrodrigo.github.io/skforecast/0.9.1/faq/cyclical-features-time-series.html)
 * Radial Basis Functions - [skforecast](https://joaquinamatrodrigo.github.io/skforecast/0.9.1/faq/cyclical-features-time-series.html)
