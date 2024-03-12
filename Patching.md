@@ -2,7 +2,10 @@
 
 **Idea I**: Leave Native CRS
 
-> We leave the native coordinate system as-is. We can hope that the ML method will be able to account for the weird inconsistencies. A similar code base is done with the [Geo FNO](https://arxiv.org/abs/2207.05209)
+> We leave the native coordinate system as-is. We can hope that the ML method will be able to account for the weird inconsistencies. A similar code base is done with the 
+* [Geo FNO](https://arxiv.org/abs/2207.05209)
+* [Spherical Convolutions](https://blog.research.google/2023/10/scalable-spherical-cnns-for-scientific.html)
+* 
 
 ***
 
