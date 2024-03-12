@@ -38,10 +38,22 @@
 
 #### Create DateTime Series
 
+**Dates**
+
 ```Python
-dates = pd.date_range(start="2000/01/01", freq="D", periods=10)
-time = xr.cftime_range("1990-01", "1992-01", freq="ME")
+dates = pd.date_range(start="2000/01/01", freq="D", periods=10, tz='Asia/Tokyo')
+# change timezone
+dates = dates.tz_localize("Europe/Berlin")
+dates = xr.cftime_range("1990-01", "1992-01", freq="ME")
 ```
+
+**Times**
+```Python
+# create time range
+times = pd.date_range("11:00", "21:30", freq="30min").time
+times = pd.timedelta_range("11:00:00", "21:30:00", freq="30min")
+```
+
 
 #### Create Temporal Features
 
