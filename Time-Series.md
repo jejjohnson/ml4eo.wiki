@@ -19,8 +19,9 @@
 
 * Date-Decomposition -> Year, DOY, Season, Month, Day, Hour
 * Min-Max Rescale -> [0,1], [-1,1]
-* Cyclic Features (Sin, Cosine) - [skforecast](https://joaquinamatrodrigo.github.io/skforecast/0.9.1/faq/cyclical-features-time-series.html)
+* Cyclic Features (Sin, Cosine) - [skforecast](https://joaquinamatrodrigo.github.io/skforecast/0.9.1/faq/cyclical-features-time-series.html), [Blog - General Pandas Function](https://medium.com/@axelazara6/why-we-need-encoding-cyclical-features-79ecc3531232)
 * B-Splines - [skforecast](https://joaquinamatrodrigo.github.io/skforecast/0.9.1/faq/cyclical-features-time-series.html)
 * Radial Basis Functions - [skforecast](https://joaquinamatrodrigo.github.io/skforecast/0.9.1/faq/cyclical-features-time-series.html)
 * Fourier Decomposition - [stribor](https://github.com/mbilos/stribor/blob/master/stribor/net/time_net.py#L45)
 * Sinusoidal Positional Embeddings
+* [Kernels](https://github.com/ant-research/nonstationary-time-aware-kernelized-attention)
