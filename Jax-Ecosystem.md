@@ -26,8 +26,8 @@
 ***
 **Convolutions**
 
-* kernex
-* serket
+* [Kernex](https://github.com/ASEM000/kernex)
+* [Serket](https://serket.readthedocs.io/API/convolution.html#serket.nn.spectral_conv_nd)
 
 ***
 **Integration**
