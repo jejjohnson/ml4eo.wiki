@@ -1,11 +1,11 @@
 
-**Analysis**
+## **Analysis**
 
 * [Autoregressive Models for time series](https://python.plainenglish.io/exploring-autoregressive-ar-models-techniques-for-effective-time-series-analysis-c90abcca2266)
 * [Time Series & Stationarity](https://python.plainenglish.io/time-series-analysis-mastering-the-concepts-of-stationarity-c9fc489893cf)
 
 
-**Cross Validation**
+## **Cross Validation**
 
 * [CV 4 Time Series](https://python.plainenglish.io/cross-validation-techniques-for-time-series-data-d1ad7a3a680b)
 * [Google Search Results](https://www.google.com/search?sca_esv=7477cf2eeab98e7f&sxsrf=ACQVn09toVoBThTlPRoOMLizqZnMwO9cog:1710073070836&q=time+series+split&tbm=isch&source=lnms&sa=X&ved=2ahUKEwiz8LTP1umEAxVpgP0HHTiQD08Q0pQJegQIEBAB&biw=1209&bih=686&dpr=2.5)
@@ -17,7 +17,8 @@
 
 ## Time Series Features
 
-* One-Hot Encoding Date -> Year, Season, Month, DOY
+* Date-Decomposition -> Year, Season, Month, DOY
+* Rescale -> [0,1], [-1,1]
 * Cyclic Features (Sin, Cosine) - [skforecast](https://joaquinamatrodrigo.github.io/skforecast/0.9.1/faq/cyclical-features-time-series.html)
 * B-Splines - [skforecast](https://joaquinamatrodrigo.github.io/skforecast/0.9.1/faq/cyclical-features-time-series.html)
 * Radial Basis Functions - [skforecast](https://joaquinamatrodrigo.github.io/skforecast/0.9.1/faq/cyclical-features-time-series.html)
