@@ -38,8 +38,8 @@ time = xr.cftime_range("1990-01", "1992-01", freq="ME")
 
 #### Create Temporal Features
 
-[Source - Blog](https://harrisonpim.com/blog/the-best-way-to-encode-dates-times-and-other-cyclical-features)
-
+- [Source - Blog](https://harrisonpim.com/blog/the-best-way-to-encode-dates-times-and-other-cyclical-features)
+- [xarray DateTime Features](https://docs.xarray.dev/en/stable/user-guide/time-series.html#datetime-components)
 
 ```Python
 df['year'] = df['datetime'].dt.year
@@ -59,6 +59,8 @@ date_features = df[[
 
 #### Create Cyclic Temporal Features
 
+[CyclicFeatures](https://feature-engine.trainindata.com/en/latest/user_guide/creation/CyclicalFeatures.html)
+
 ```Python
 
 data['hour_sin'] = np.sin(2 * np.pi * data['hour']/24.0)
@@ -71,5 +73,4 @@ def encode(data, col, max_val) :
 
 data = encode(data, 'month', 12)
 data = encode(data, 'day of week', 7)
-
 ```
