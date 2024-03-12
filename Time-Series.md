@@ -21,3 +21,4 @@
 * B-Splines - [skforecast](https://joaquinamatrodrigo.github.io/skforecast/0.9.1/faq/cyclical-features-time-series.html)
 * Radial Basis Functions - [skforecast](https://joaquinamatrodrigo.github.io/skforecast/0.9.1/faq/cyclical-features-time-series.html)
 * Fourier Decomposition - [stribor](https://github.com/mbilos/stribor/blob/master/stribor/net/time_net.py#L45)
+* Sinusoidal Positional Embeddings
