@@ -134,6 +134,7 @@
 * [s2wav](https://github.com/astro-informatics/s2wav)
 * [orthax](https://github.com/f0uriest/orthax)
 * [**SphericalHarmonics**](https://github.com/vdutor/SphericalHarmonics) - spherical harmonics (numpy, JAX, PyTorch, TF)
+* [Jax Implementation](https://jax.readthedocs.io/en/latest/_autosummary/jax.scipy.special.sph_harm.html)
 
 ***
 **Parallel Programming**
