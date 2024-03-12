@@ -26,4 +26,5 @@ xds_utm.rio.crs
 
 **Idea III**: Choose a general coordinate system.
 
-> Example [Major-TOM](https://huggingface.co/Major-TOM)
+> Here, we choose a generalized coordinate system like UTM or [Major-TOM](https://huggingface.co/Major-TOM). Then we create patches based on those grid points.
+
