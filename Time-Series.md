@@ -74,3 +74,7 @@ def encode(data, col, max_val) :
 data = encode(data, 'month', 12)
 data = encode(data, 'day of week', 7)
 ```
+
+#### Rescale Time Based on Offset
+
+- [xarray docs](https://docs.xarray.dev/en/stable/user-guide/time-series.html#datetime-components)
