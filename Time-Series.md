@@ -41,7 +41,7 @@
 **Dates**
 
 ```Python
-dates = pd.date_range(start="2000/01/01", freq="D", periods=10, tz='Asia/Tokyo')
+dates = pd.date_range(start="2000/01/01", freq="D", periods=10, units=D, tz='Asia/Tokyo')
 # change timezone
 dates = dates.tz_localize("Europe/Berlin")
 dates = xr.cftime_range("1990-01", "1992-01", freq="ME")
