@@ -2,8 +2,10 @@
 
 **Tutorials**
 
-* [PyTrees](https://predictivesciencelab.github.io/advanced-scientific-machine-learning/types_and_models/04_pytrees.html)
+* [Jax Tutorial 101](https://jax.readthedocs.io/en/latest/jax-101/index.html)
+* [PyTrees](https://predictivesciencelab.github.io/advanced-scientific-machine-learning/types_and_models/04_pytrees.html) | [Jax PyTrees Tutorial](https://jax.readthedocs.io/en/latest/pytrees.html)
 * [Differentiable Programming](https://predictivesciencelab.github.io/advanced-scientific-machine-learning/differentiation/00_intro.html)
+* [Autodidax: Jax From Scratch](https://jax.readthedocs.io/en/latest/autodidax.html)
 
 ***
 ## **Software**
