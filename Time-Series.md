@@ -29,5 +29,6 @@
 ## PseudoCode
 
 ```Python
+dates = pd.date_range(start="2000/01/01", freq="D", periods=10)
 time = xr.cftime_range("1990-01", "1992-01", freq="ME")
 ```
