@@ -17,11 +17,12 @@
 * Selection/Subset/Slice - Region, Period
 * Coordinate Reference System
 * Resample - Frequency
-* Coarsen - Spatial Scale, construct, reduce
-* Rolling - construct, reduce
-* Groupby - 
+* Coarsen Reductions - Spatial Scale, construct, reduce
+* Rolling Transformations - construct, reduce
+* Groupby Reductions
+* Weighted Reductions
 
-**Higher Level Tasks**
+## **Higher Level Tasks**
 
 * Calculate Physical Quantities - Radiance, Reflectance, Kinetic Energy, 
 * Discretization - Histogram (Counts, Max, Mean)
@@ -32,6 +33,7 @@
 * Interpolate - Unstructured, Curvilinear, Rectilinear, Regular, Target (Regrid), Lower Res (Resample/Coarsen)
 * Interpolate NANs - [Astrophysics - Conv + NANs](https://docs.astropy.org/en/stable/convolution/), [pyinterp - LOESS, Gauss-Seidel](https://pangeo-pyinterp.readthedocs.io/en/latest/auto_examples/ex_fill_undef.html), [SciPy - Unstructured, Rectilinear](https://docs.scipy.org/doc/scipy/reference/interpolate.html#multivariate-interpolation)
 * Filtering - Channel, Space, Time
+* Masking - RegionMask
 
 **Machine Learning Pre-Processing**
 
