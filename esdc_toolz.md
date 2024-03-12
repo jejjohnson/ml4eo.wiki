@@ -15,8 +15,8 @@
 * Selection/Subset/Slice - Region, Period
 * Coordinate Reference System - Reproject, Resample
 * Resample - Frequency
-* Coarsen - Spatial Scale
-* Rolling -
+* Coarsen - Spatial Scale, construct, reduce
+* Rolling - construct, reduce
 * Groupby - 
 
 **Higher Level Tasks**
