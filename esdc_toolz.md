@@ -9,11 +9,13 @@
 * Apply Preprocessing Function to multiple files
 
 
-**Core Operations**
+## **Core Operations**
+
+> These are mainly native `xarray` functions that already exists that can do basic things.
 
 * Validate Coordinates - Lat, Lon, Time (Names, Attributes, Ranges, Bounds)
 * Selection/Subset/Slice - Region, Period
-* Coordinate Reference System - Reproject, Resample
+* Coordinate Reference System
 * Resample - Frequency
 * Coarsen - Spatial Scale, construct, reduce
 * Rolling - construct, reduce
@@ -26,7 +28,8 @@
 * Climatology - Frequency
 * Anomalies - Filtering + Climatology
 * Coordinate Encoders - Time, Space, Wavelength
-* Interpolate - Unstructured, Curvilinear, Rectilinear, Regular, Target (Regrid)
+* Reprojection
+* Interpolate - Unstructured, Curvilinear, Rectilinear, Regular, Target (Regrid), Lower Res (Resample/Coarsen)
 * Interpolate NANs - [Astrophysics - Conv + NANs](https://docs.astropy.org/en/stable/convolution/), [pyinterp - LOESS, Gauss-Seidel](https://pangeo-pyinterp.readthedocs.io/en/latest/auto_examples/ex_fill_undef.html), [SciPy - Unstructured, Rectilinear](https://docs.scipy.org/doc/scipy/reference/interpolate.html#multivariate-interpolation)
 * Filtering - Channel, Space, Time
 
