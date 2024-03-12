@@ -52,3 +52,18 @@ Direction A to B:
 * GOES 16
 * Sentinel
 * LANDSAT
+
+***
+
+
+## Demo API
+
+```Python
+# create bounding box from coordinates
+bbox = BoundingBox.from_xy(x, y, crs=None)
+# create geobox from bounding box
+geobox = GeoBox.from_bbox(bbox, crs=None, tight=False, shape=None, resolution=None, anchor='default', tol=0.01)
+# calculate utm coordinates
+CRS.utm(x, y=None, /, datum_name='WGS 84')
+
+```
