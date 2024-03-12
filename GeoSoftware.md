@@ -51,6 +51,11 @@
 * [pyresample](https://pyresample.readthedocs.io/en/latest/)
 * [geotiepoints](https://python-geotiepoints.readthedocs.io/en/latest/)
 
+***
+**Filtering**
+
+* [GCM-filter](https://gcm-filters.readthedocs.io/en/latest/)
+* [xr-scipy](https://github.com/hippalectryon-0/xr-scipy)
 
 ***
 
