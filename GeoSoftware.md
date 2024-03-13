@@ -114,3 +114,8 @@
 * pre-commit-config
 * GitHub Actions
 * Scalene
+
+
+**Help**
+
+* GitHub Copilot - [Guides](https://www.youtube.com/playlist?list=PLj6YeMhvp2S5_hvBl2SE-7YCHYlLQ0bPt)
